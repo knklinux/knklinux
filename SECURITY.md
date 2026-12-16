@@ -1,21 +1,12 @@
 # Security Policy
 
-## Supported Versions
+## Reporting a vulnerability
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+If you find a security issue in one of my repositories, please report it privately:
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+- Use the **GitHub Security Advisories** "Report a vulnerability" button on the affected repository.
+- Or email **knklinux@gmail.com** (PGP key available on request).
 
-## Reporting a Vulnerability
+Please include the affected repository and commit, reproduction steps, impact, and a minimal proof of concept.
 
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+I aim to acknowledge reports within 5 business days. Please do not open public issues for security vulnerabilities.
